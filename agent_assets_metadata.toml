@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "EtB6eizJKXwaKw-uYxbHR"
+uri = "file://artifacts/portfolio/src/assets/neovault.png"
+type = "image"
+title = "NeoVault DeFi Dashboard"
+
+[[generated]]
+id = "1Z5dOO8kUNTjZ5ajJbh4k"
+uri = "file://artifacts/portfolio/src/assets/parallax.png"
+type = "image"
+title = "Parallax Studio Website"
+
+[[generated]]
+id = "z3gJgy5VSFoawZADBq6n3"
+uri = "file://artifacts/portfolio/src/assets/quantumchat.png"
+type = "image"
+title = "QuantumChat App"
+
+[[generated]]
+id = "b0dcFL1Fd5xrsgwT3vAMN"
+uri = "file://artifacts/portfolio/src/assets/astrotrack.png"
+type = "image"
+title = "AstroTrack Platform"
+
+[[generated]]
+id = "ddBUwIV4s8u1cIZwfKqhE"
+uri = "file://artifacts/portfolio/src/assets/thumb-studymate.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "2k4ELxV678p5Xvw0jhTSh"
+uri = "file://artifacts/portfolio/src/assets/thumb-resumeiq.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "aj5vxptzMyt-yscraSVxe"
+uri = "file://artifacts/portfolio/src/assets/thumb-taskbot.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "3vLQGdPFD0-VxDAInEklu"
+uri = "file://artifacts/portfolio/src/assets/thumb-focusplanner.png"
+type = "image"
+title = "generated_image"
